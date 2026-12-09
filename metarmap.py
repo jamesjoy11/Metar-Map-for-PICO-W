@@ -48,7 +48,7 @@ pixels = Neopixel(LED_COUNT, LED_PIN, 0, LED_ORDER)
 pixels.brightness(LED_BRIGHTNESS)
 
 def metar(airports):
-    url = "https://www.aviationweather.gov/api/data/metar?ids=" + ",".join([item for item in airports if item != "NULL"]) + "&format=xml&mostRecentForEachStation=postfilter"
+    url = "https://www.aviationweather.gov/api/data/metar?ids=" + ",".join([item for item in airports if item != "NULL"]) + "&format=xml"
 
     j=0
     try:
